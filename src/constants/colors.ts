@@ -1,0 +1,17 @@
+export const colors = {
+  background: '#0B1020',
+  surface: '#141B34',
+  surfaceAlt: '#1B2444',
+  border: '#2A335A',
+  text: '#F3F5FF',
+  mutedText: '#AEB7D8',
+  primary: '#7C5CFF',
+  secondary: '#00C2FF',
+  success: '#27C498',
+  warning: '#FFB648',
+  danger: '#FF6B7A',
+  chip: '#202A4E',
+  white: '#FFFFFF',
+  gradientPrimary: ['#7C5CFF', '#00C2FF'] as const,
+  gradientSuccess: ['#27C498', '#6EE7B7'] as const,
+};

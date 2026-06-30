@@ -1,0 +1,88 @@
+import { InterviewCategory } from '../types/interview';
+
+export const interviewCategories: InterviewCategory[] = [
+  {
+    id: 'frontend',
+    title: 'Frontend',
+    subtitle: 'React, UI, state, APIs',
+    description: 'Practice the questions most common in frontend developer interviews.',
+    accent: ['#7C5CFF', '#4F46E5'],
+    questions: [
+      { id: 'f1', prompt: 'Tell me about yourself.', hint: 'Give a concise story tied to frontend work.' },
+      { id: 'f2', prompt: 'What is React Native and when would you use it?', hint: 'Cover cross-platform benefits and trade-offs.' },
+      { id: 'f3', prompt: 'How do REST APIs work in a mobile application?', hint: 'Explain requests, responses, auth, and error handling.' },
+      { id: 'f4', prompt: 'Describe a difficult bug you fixed.', hint: 'Use a structured before, during, after story.' },
+      { id: 'f5', prompt: 'Why should we hire you for this frontend role?', hint: 'Connect skills, projects, and impact.' },
+    ],
+  },
+  {
+    id: 'react',
+    title: 'React',
+    subtitle: 'Hooks, rendering, performance',
+    description: 'Sharpen React-specific answers for internships and junior developer roles.',
+    accent: ['#00C2FF', '#2563EB'],
+    questions: [
+      { id: 'r1', prompt: 'What problem does React solve better than plain JavaScript?' },
+      { id: 'r2', prompt: 'Explain the purpose of hooks like useState and useEffect.' },
+      { id: 'r3', prompt: 'How would you optimize a slow React screen?' },
+      { id: 'r4', prompt: 'What is the difference between controlled and uncontrolled components?' },
+      { id: 'r5', prompt: 'Tell me about a React project you are proud of.' },
+    ],
+  },
+  {
+    id: 'javascript',
+    title: 'JavaScript',
+    subtitle: 'Core language and async',
+    description: 'Prepare for JavaScript fundamentals and applied engineering questions.',
+    accent: ['#F59E0B', '#F97316'],
+    questions: [
+      { id: 'j1', prompt: 'Explain the event loop in simple terms.' },
+      { id: 'j2', prompt: 'What is the difference between var, let, and const?' },
+      { id: 'j3', prompt: 'How do promises and async/await work?' },
+      { id: 'j4', prompt: 'What are closures and where are they useful?' },
+      { id: 'j5', prompt: 'How would you debug an unexpected undefined error?' },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend',
+    subtitle: 'APIs, databases, systems',
+    description: 'A starter set for server-side engineering interviews.',
+    accent: ['#10B981', '#059669'],
+    questions: [
+      { id: 'b1', prompt: 'What happens when a client sends a request to a backend server?' },
+      { id: 'b2', prompt: 'How would you design a basic authentication system?' },
+      { id: 'b3', prompt: 'Explain the difference between SQL and NoSQL databases.' },
+      { id: 'b4', prompt: 'How do you make an API reliable and secure?' },
+      { id: 'b5', prompt: 'Tell me about a backend challenge you handled.' },
+    ],
+  },
+  {
+    id: 'behavioral',
+    title: 'Behavioral',
+    subtitle: 'Leadership and teamwork',
+    description: 'Build stronger stories for HR, leadership, and teamwork rounds.',
+    accent: ['#EC4899', '#8B5CF6'],
+    questions: [
+      { id: 'h1', prompt: 'Tell me about a time you handled conflict in a team.' },
+      { id: 'h2', prompt: 'Describe a time you failed and what you learned.' },
+      { id: 'h3', prompt: 'How do you prioritize work when everything feels urgent?' },
+      { id: 'h4', prompt: 'Give an example of taking initiative without being asked.' },
+      { id: 'h5', prompt: 'What motivates you to grow in your career?' },
+    ],
+  },
+  {
+    id: 'freshers',
+    title: 'Freshers',
+    subtitle: 'Campus and internship prep',
+    description: 'Focused interview sets for campus placements and first-job applications.',
+    accent: ['#22C55E', '#06B6D4'],
+    questions: [
+      { id: 'c1', prompt: 'Introduce yourself as a fresher candidate.' },
+      { id: 'c2', prompt: 'What skills make you ready for this internship?' },
+      { id: 'c3', prompt: 'Tell me about a college or personal project.' },
+      { id: 'c4', prompt: 'How do you learn new technologies quickly?' },
+      { id: 'c5', prompt: 'Where do you see yourself in the next three years?' },
+    ],
+  },
+];
